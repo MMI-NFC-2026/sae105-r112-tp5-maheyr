@@ -21,3 +21,13 @@ img[data-full-img] {
     transform: scale(0.1);
   }
 }
+/* Le fond derrière le dialogue : noir semi-transparent, qui apparaît en fondu */
+dialog#lightbox::backdrop {
+  background-color: rgb(0 0 0 / 0.8);
+  animation: fondu 3s;
+}
+@keyframes fondu {
+  from {
+    opacity: 0;
+  }
+}
