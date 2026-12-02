@@ -12,3 +12,12 @@ img[data-full-img] {
   border: none;
   cursor: pointer;
 }
+/* À l'ouverture, le dialogue grandit de 10 % à 100 % en 600 ms */
+#lightbox[open] {
+  animation: zoom 600ms;
+}
+@keyframes zoom {
+  from {
+    transform: scale(0.1);
+  }
+}
