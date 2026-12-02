@@ -1,3 +1,8 @@
 /**
 * Lightbox
 */
+
+/* Les miniatures sont cliquables : curseur en forme de main */
+img[data-full-img] {
+  cursor: pointer;
+}
