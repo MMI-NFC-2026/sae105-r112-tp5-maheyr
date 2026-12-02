@@ -6,3 +6,9 @@
 img[data-full-img] {
   cursor: pointer;
 }
+/* Le dialogue : sans bordure ni marge intérieure, juste l'image */
+#lightbox {
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
